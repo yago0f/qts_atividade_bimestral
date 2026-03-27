@@ -8,3 +8,4 @@ def test_validar_valor_zero():
 
 def test_falha_proposital():
     assert calcular_total(2, 5) == 10
+    
